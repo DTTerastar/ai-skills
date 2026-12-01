@@ -1,13 +1,15 @@
 # ai-skills
 
-Public Claude Code skills, packaged as a plugin marketplace.
+Public skills for Claude Code and Codex in Paseo.
+
+## gh-tail
+
+Install the Claude Code plugin from the marketplace:
 
 ```
 /plugin marketplace add DTTerastar/ai-skills
 /plugin install gh-tail@dtterastar-skills
 ```
-
-## gh-tail
 
 The plugin has one skill, `keep-it-fresh`. Tell the agent "keep it fresh" and it keeps commands
 running under Claude Code's Monitor tool for the things it has told you are waiting on you, so it
@@ -21,6 +23,16 @@ It needs a gh-tail release newer than 0.3.0 on each machine, for the `check` kin
 
 ```sh
 gh extension install KimNorgaard/gh-tail
+```
+
+## Paseo Fresh
+
+[Paseo Fresh](skills/paseo-fresh/SKILL.md) lets a Codex agent in Paseo follow a pull or merge request between turns. Ask it to “keep this PR fresh” and give it the PR URL. New comments, reviews, checks, and closure return to the same conversation. The skill requires Paseo’s change-request subscription tools. Deployment updates are visible when a provider posts them as a PR check or comment.
+
+To install, ask Codex:
+
+```text
+Use $skill-installer to install skills/paseo-fresh from DTTerastar/ai-skills.
 ```
 
 ## License
