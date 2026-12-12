@@ -23,7 +23,6 @@ After handling current work, finish the turn. Paseo delivers future events to th
 
 Use the event URL to read the full comment, review, or failing check. Match checks to the relevant commit. Recognize bot build notices and your own replies by their content or IDs, especially when you share the user's forge identity.
 
-
 When asked to resolve feedback, evaluate each automated finding against the current code. Trace the inputs and conditions that could cause the reported failure. If its premise is wrong, explain why in the review thread. For a reachable defect introduced by the PR, fix the underlying cause, even if that touches several files. If a sound fix would substantially expand the PR's scope, explain the tradeoff to the owner before changing the design. Avoid a local workaround just to satisfy the reviewer.
 
 If the risk is credible but depends on a hypothetical condition and the proper fix requires architectural work, add or update one entry in the affected repository's `docs/technical-debt.md`. Create the file on the first such entry. Describe the trigger, consequence, why a local patch would be brittle, and what evidence or planned change would justify revisiting it. Link the review thread.
