@@ -35,6 +35,16 @@ To install, ask Codex:
 Use $skill-installer to install skills/paseo-fresh from DTTerastar/ai-skills.
 ```
 
+## Crow Fresh
+
+[Crow Fresh](skills/crow-fresh/SKILL.md) teaches an agent to watch a Crow CI pipeline after a push or PR: wait for it with `crow mcp`, the `crow` CLI (distributed as `crow-cli`) or the HTTP API, and read a failed step's log. It needs `CROW_SERVER` and `CROW_TOKEN` in the environment.
+
+To install, ask Codex:
+
+```text
+Use $skill-installer to install skills/crow-fresh from DTTerastar/ai-skills.
+```
+
 ## License
 
 MIT
