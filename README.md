@@ -2,6 +2,16 @@
 
 Public skills for Claude Code and Codex in Paseo.
 
+## Manager
+
+Ask Codex to “be a manager” in a repository. [Manager](skills/manager/SKILL.md) tracks open GitHub issues and PRs, recommends what to tackle next, delegates coding to Sol or Opus, and manually tests changes before bringing you final decisions. Say “use Opus” or “use Sol” to switch workers for new assignments.
+
+To install, ask Codex:
+
+```text
+Use $skill-installer to install skills/manager from DTTerastar/ai-skills.
+```
+
 ## gh-tail
 
 Install the Claude Code plugin from the marketplace:
